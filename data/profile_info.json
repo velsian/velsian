@@ -1,0 +1,66 @@
+{
+  "username": "velsian",
+  "rows": [
+    [
+      "host"
+    ],
+    [
+      "kv",
+      "Name",
+      "Velsian"
+    ],
+    [
+      "kv",
+      "Focus",
+      "Networking & systems"
+    ],
+    [
+      "gap"
+    ],
+    [
+      "sec",
+      "Working with"
+    ],
+    [
+      "kv",
+      "Languages",
+      "Go, Python, JS, TypeScript"
+    ],
+    [
+      "kv",
+      "Tools",
+      "Linux, Git, Docker"
+    ],
+    [
+      "kv",
+      "Labs",
+      "Traffic analysis, Kubernetes"
+    ],
+    [
+      "gap"
+    ],
+    [
+      "sec",
+      "About"
+    ],
+    [
+      "bul",
+      "Learning through hands-on work."
+    ],
+    [
+      "bul",
+      "Building small, useful tools."
+    ],
+    [
+      "gap"
+    ],
+    [
+      "sec",
+      "Interests"
+    ],
+    [
+      "bul",
+      "Networking, Linux & packet analysis."
+    ]
+  ]
+}
